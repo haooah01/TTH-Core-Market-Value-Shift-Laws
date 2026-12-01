@@ -1,4 +1,4 @@
-# Quy-Lu-t-D-ch-Chuy-n-Gi-Tr-C-t-L-i-C-a-Th-Tr-ng
+# TTH-Core-Market-Value-Shift-Laws
 
 Thị trường vận hành dựa trên cơ chế giá trị thực tế, chứ không phải khối lượng kiến thức lý thuyết. Nhận định của bạn hoàn toàn chính xác và phản ánh đúng bản chất của nền kinh tế hiện đại: Giá trị bạn nhận được tỷ lệ thuận với mức độ nan giải của vấn đề bạn giải quyết, độ hiếm của bạn trên thị trường và kết quả cuối cùng bạn tạo ra.
 Để nhìn nhận sâu sắc hơn về tư duy này, chúng ta có thể bóc tách ba biến số cốt lõi tạo nên "công thức thu nhập" của một cá nhân hay doanh nghiệp:
